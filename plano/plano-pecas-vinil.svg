@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1560" viewBox="0 0 1000 1560" font-family="Arial, Helvetica, sans-serif">
-  <rect width="1000" height="1560" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1000" height="1500" fill="#ffffff"/>
   <text x="40" y="45" font-size="26" font-weight="bold" fill="#1a2a4a">Plano de corte – peças de vinil (medidas em cm, escala 1:50)</text>
   <g fill="#dbe7f7" stroke="#1a3a7a" stroke-width="2">
     <rect x="60" y="90" width="600" height="70"/>
@@ -39,7 +39,7 @@
   <g font-size="15" fill="#333"><text x="370" y="1025">120</text><text x="770" y="1025">120</text></g>
 
   <g font-size="16" fill="#222">
-    <rect x="60" y="1200" width="880" height="340" fill="#f6f8fb" stroke="#c5cfdd"/>
+    <rect x="60" y="1200" width="880" height="280" fill="#f6f8fb" stroke="#c5cfdd"/>
     <text x="80" y="1235" font-weight="bold" font-size="18">Resumo das áreas</text>
     <text x="80" y="1270" font-weight="bold">Peça</text><text x="200" y="1270" font-weight="bold">Medida (cm)</text>
     <text x="400" y="1270" font-weight="bold">Qtd</text><text x="480" y="1270" font-weight="bold">Área unit.</text><text x="660" y="1270" font-weight="bold">Área total</text>
@@ -49,8 +49,5 @@
     <text x="80" y="1390">F</text><text x="200" y="1390">210 × 35</text><text x="400" y="1390">1</text><text x="480" y="1390">0,735 m²</text><text x="660" y="1390">0,735 m²</text>
     <text x="80" y="1420">G</text><text x="200" y="1420">240 × 35</text><text x="400" y="1420">1</text><text x="480" y="1420">0,840 m²</text><text x="660" y="1420">0,840 m²</text>
     <text x="80" y="1450">H + I</text><text x="200" y="1450">150 × 120</text><text x="400" y="1450">2</text><text x="480" y="1450">1,800 m²</text><text x="660" y="1450">3,600 m²</text>
-    <line x1="80" y1="1470" x2="920" y2="1470" stroke="#999"/>
-    <text x="80" y="1505" font-weight="bold" font-size="20">TOTAL (9 peças)</text>
-    <text x="660" y="1505" font-weight="bold" font-size="20" fill="#222">9,385 m²</text>
   </g>
 </svg>
