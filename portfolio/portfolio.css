@@ -80,7 +80,7 @@ img { display: block; max-width: 100%; }
 @keyframes deslizar { to { transform: translateX(-50%); } }
 
 /* Secções */
-.secao { padding: 120px 0; border-bottom: 1px solid var(--linha); scroll-margin-top: 64px; }
+.secao { padding: 72px 0; border-bottom: 1px solid var(--linha); scroll-margin-top: 64px; }
 
 /* Serviços: toque para abrir */
 .servicos { list-style: none; padding: 0; margin: 0; counter-reset: s; border-bottom: 1px solid var(--linha); }
@@ -201,7 +201,7 @@ img { display: block; max-width: 100%; }
   .moldura-secao { padding: 24px 20px; }
   .servico button span { font-size: 18px; }
   .moldura figcaption { font-size: 18px; padding: 12px 2px 14px; }
-  .secao { padding: 72px 0; }
+  .secao { padding: 43px 0; }
   .secao-topo { margin-bottom: 32px; }
   .servico-dentro { padding-left: 0; }
   .servico-dentro p { margin-bottom: 16px; }

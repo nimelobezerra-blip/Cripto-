@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css?v=202612041331">
-  <script src="portfolio.js?v=202612041331" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=202612041410">
+  <script src="portfolio.js?v=202612041410" defer></script>
 </head>
 <body>
 
@@ -37,6 +37,17 @@
         <h1>Vinil bem aplicado <em>muda qualquer espaço.</em></h1>
       </div>
       <div class="faixa" aria-hidden="true"><div class="faixa-trilho"><span>Películas para vidro</span><span>Espelhado</span><span>Proteção UV</span><span>Vinil de recorte</span><span>Decoração de viaturas</span><span>Stands e eventos</span><span>Montras e fachadas</span><span>Revestimento de móveis</span><span>Sinalética em vinil</span></div></div>
+    </section>
+
+    <section class="secao secao-video" aria-label="Vídeo">
+      <div class="wrap">
+        <figure class="moldura">
+          <div class="foto hero-video">
+            <video src="fotos/banner.mp4?v=202612040910" poster="fotos/banner-capa.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo: aplicação de lettering em vinil num stand"></video>
+          </div>
+          <figcaption><span class="ao-vivo">Em obra</span><span>Lisboa</span></figcaption>
+        </figure>
+      </div>
     </section>
 
     <section id="servicos" class="secao">
@@ -101,36 +112,27 @@
 
     <section id="trabalhos" class="secao">
       <div class="wrap">
-        <header class="secao-topo">
-          <h2>Trabalhos</h2>
-        </header>
+        <div class="moldura moldura-secao">
+          <header class="secao-topo">
+            <h2>Trabalhos</h2>
+          </header>
 
-        <div class="filtros" role="group" aria-label="Filtrar trabalhos">
-          <button type="button" class="filtro ativo" data-filtro="montra" aria-pressed="true">Montra</button>
-          <button type="button" class="filtro" data-filtro="privacidade" aria-pressed="false">Película de privacidade</button>
-          <button type="button" class="filtro" data-filtro="espelhada" aria-pressed="false">Película espelhada</button>
-          <button type="button" class="filtro" data-filtro="eventos" aria-pressed="false">Eventos</button>
-          <button type="button" class="filtro" data-filtro="carros" aria-pressed="false">Carros</button>
-          <button type="button" class="filtro" data-filtro="contentor" aria-pressed="false">Contentor</button>
-          <button type="button" class="filtro" data-filtro="moveis" aria-pressed="false">Móveis</button>
-        </div>
-
-        <!-- Para adicionar uma foto: copie esta linha para dentro da lista e troque o nome e a categoria
-        <li data-cat="montra"><button type="button" data-foto="NOME" data-legenda="Legenda"><img src="fotos/NOME-p.webp" alt="Descrição" loading="lazy"><span>Título</span></button></li>
-        -->
-        <ul class="galeria"></ul>
-        <p class="vazio">Fotos em breve.</p>
-      </div>
-    </section>
-
-    <section class="secao secao-video" aria-label="Vídeo">
-      <div class="wrap">
-        <figure class="moldura">
-          <div class="foto hero-video">
-            <video src="fotos/banner.mp4?v=202612040910" poster="fotos/banner-capa.webp" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo: aplicação de lettering em vinil num stand"></video>
+          <div class="filtros" role="group" aria-label="Filtrar trabalhos">
+            <button type="button" class="filtro ativo" data-filtro="montra" aria-pressed="true">Montra</button>
+            <button type="button" class="filtro" data-filtro="privacidade" aria-pressed="false">Película de privacidade</button>
+            <button type="button" class="filtro" data-filtro="espelhada" aria-pressed="false">Película espelhada</button>
+            <button type="button" class="filtro" data-filtro="eventos" aria-pressed="false">Eventos</button>
+            <button type="button" class="filtro" data-filtro="carros" aria-pressed="false">Carros</button>
+            <button type="button" class="filtro" data-filtro="contentor" aria-pressed="false">Contentor</button>
+            <button type="button" class="filtro" data-filtro="moveis" aria-pressed="false">Móveis</button>
           </div>
-          <figcaption><span class="ao-vivo">Em obra</span><span>Lisboa</span></figcaption>
-        </figure>
+
+          <!-- Para adicionar uma foto: copie esta linha para dentro da lista e troque o nome e a categoria
+          <li data-cat="montra"><button type="button" data-foto="NOME" data-legenda="Legenda"><img src="fotos/NOME-p.webp" alt="Descrição" loading="lazy"><span>Título</span></button></li>
+          -->
+          <ul class="galeria"></ul>
+          <p class="vazio">Fotos em breve.</p>
+        </div>
       </div>
     </section>
 
