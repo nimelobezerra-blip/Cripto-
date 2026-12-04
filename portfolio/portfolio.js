@@ -89,6 +89,16 @@ comp.querySelector("input").addEventListener("input", (e) =>
   comp.style.setProperty("--pos", e.target.value + "%")
 );
 
+// Serviços: toque para abrir e ver detalhes
+document.querySelectorAll(".servico button").forEach((b) =>
+  b.addEventListener("click", () => {
+    const li = b.closest(".servico");
+    const abrir = !li.classList.contains("aberto");
+    li.classList.toggle("aberto", abrir);
+    b.setAttribute("aria-expanded", abrir);
+  })
+);
+
 // Faixa em movimento: duplica o conteúdo para o ciclo não ter cortes
 const trilho = document.querySelector(".faixa-trilho");
 if (trilho) trilho.innerHTML += trilho.innerHTML;
