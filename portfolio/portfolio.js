@@ -88,15 +88,18 @@ caixa.addEventListener("touchend", (e) => {
 });
 
 // Antes e depois
-const comp = document.querySelector(".comparar");
-const compBarra = comp.querySelector("input");
-compBarra.addEventListener("input", (e) =>
-  comp.style.setProperty("--pos", e.target.value + "%")
+const comps = document.querySelectorAll(".comparar");
+comps.forEach((c) =>
+  c.querySelector("input").addEventListener("input", (e) =>
+    c.style.setProperty("--pos", e.target.value + "%")
+  )
 );
 // Começa sempre a meio (o navegador pode lembrar a posição anterior)
 function compMeio() {
-  compBarra.value = 50;
-  comp.style.setProperty("--pos", "50%");
+  comps.forEach((c) => {
+    c.querySelector("input").value = 50;
+    c.style.setProperty("--pos", "50%");
+  });
 }
 compMeio();
 addEventListener("pageshow", compMeio);
