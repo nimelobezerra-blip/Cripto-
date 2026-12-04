@@ -114,6 +114,36 @@ document.querySelectorAll(".servico button").forEach((b) =>
   })
 );
 
+// Carrossel: deslizar para o lado para ver a próxima foto
+document.querySelectorAll(".carrossel").forEach((car) => {
+  const trilho = car.querySelector(".carrossel-trilho");
+  const pontos = [...car.querySelectorAll(".carrossel-pontos button")];
+  const ant = car.querySelector(".ant");
+  const prox = car.querySelector(".prox");
+  const total = pontos.length;
+  const atualIdx = () => Math.round(trilho.scrollLeft / trilho.clientWidth);
+  const ir = (i) => trilho.scrollTo({ left: Math.max(0, Math.min(total - 1, i)) * trilho.clientWidth });
+  function marcar() {
+    const i = atualIdx();
+    pontos.forEach((p, k) => {
+      p.classList.toggle("ativo", k === i);
+      p.setAttribute("aria-current", k === i);
+    });
+    ant.disabled = i <= 0;
+    prox.disabled = i >= total - 1;
+  }
+  pontos.forEach((p, k) => p.addEventListener("click", () => ir(k)));
+  ant.addEventListener("click", () => ir(atualIdx() - 1));
+  prox.addEventListener("click", () => ir(atualIdx() + 1));
+  trilho.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft") ir(atualIdx() - 1);
+    if (e.key === "ArrowRight") ir(atualIdx() + 1);
+  });
+  trilho.addEventListener("scroll", marcar, { passive: true });
+  filtros.forEach((b) => b.addEventListener("click", () => requestAnimationFrame(() => { trilho.scrollLeft = 0; marcar(); })));
+  marcar();
+});
+
 // Faixa em movimento: duplica o conteúdo para o ciclo não ter cortes
 const trilho = document.querySelector(".faixa-trilho");
 if (trilho) trilho.innerHTML += trilho.innerHTML;
