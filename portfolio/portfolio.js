@@ -57,7 +57,7 @@ function mostrar(li) {
   const b = li.querySelector("button");
   cImg.src = `fotos/${b.dataset.foto}.webp`;
   cImg.alt = li.querySelector("img").alt;
-  cLeg.textContent = b.dataset.legenda;
+  cLeg.textContent = b.dataset.legenda || "";
   atual = visiveis().indexOf(li);
 }
 function passar(d) {
