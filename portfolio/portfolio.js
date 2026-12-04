@@ -143,33 +143,3 @@ document.querySelectorAll(".carrossel").forEach((car) => {
   filtros.forEach((b) => b.addEventListener("click", () => requestAnimationFrame(() => { trilho.scrollLeft = 0; marcar(); })));
   marcar();
 });
-
-// Faixa em movimento: duplica o conteúdo para o ciclo não ter cortes
-const trilho = document.querySelector(".faixa-trilho");
-if (trilho) trilho.innerHTML += trilho.innerHTML;
-
-// Elementos aparecem ao rolar a página
-document.documentElement.classList.add("js");
-const revelar = document.querySelectorAll(
-  ".secao-topo, .servico, .comparar, .filtros, .vazio, .galeria, .dados-contato, .contato-acoes"
-);
-// Revela tudo o que já entrou na tela ou ficou acima dela (também ao saltar pelo menu)
-revelar.forEach((el, i) => {
-  el.classList.add("revelar");
-  if (el.classList.contains("servico")) el.style.transitionDelay = (i % 7) * 60 + "ms";
-});
-let pendente = false;
-function verificar() {
-  pendente = false;
-  revelar.forEach((el) => {
-    if (!el.classList.contains("visivel") && el.getBoundingClientRect().top < innerHeight - 40) {
-      el.classList.add("visivel");
-      setTimeout(() => (el.style.transitionDelay = ""), 1400);
-    }
-  });
-}
-addEventListener("scroll", () => {
-  if (!pendente) { pendente = true; requestAnimationFrame(verificar); }
-}, { passive: true });
-addEventListener("resize", verificar);
-verificar();
