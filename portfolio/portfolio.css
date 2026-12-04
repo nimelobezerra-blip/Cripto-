@@ -138,7 +138,9 @@ img { display: block; max-width: 100%; }
 .filtro:hover { color: var(--texto); }
 .filtro.ativo { color: var(--marca); border-bottom-color: var(--marca); font-weight: 500; }
 .galeria { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 32px 16px; }
-.galeria li[hidden], .vazio[hidden] { display: none; }
+.galeria li[hidden], .vazio[hidden], .trab-extra[hidden] { display: none; }
+.trab-extra h3 { font-size: clamp(26px, 3.4vw, 40px); font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 16px; }
+.trab-extra h3 em { font-family: var(--serif); font-style: italic; font-weight: 400; white-space: nowrap; }
 .galeria:empty { display: none; }
 .galeria button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; text-align: left; color: inherit; }
 .galeria img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; background: var(--cinza); transition: opacity .2s; }

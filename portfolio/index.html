@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css?v=202612041410">
-  <script src="portfolio.js?v=202612041410" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=202612041512">
+  <script src="portfolio.js?v=202612041512" defer></script>
 </head>
 <body>
 
@@ -50,24 +50,6 @@
       </div>
     </section>
 
-    <section class="secao secao-antes">
-      <div class="wrap">
-        <div class="moldura moldura-secao antes-grade">
-          <header class="secao-topo">
-            <h2>Privacidade <em>sem perder a luz</em></h2>
-            <p>Arraste a barra para comparar a mesma divisória de escritório antes e depois da aplicação da película jateada.</p>
-          </header>
-          <div class="comparar">
-            <img src="fotos/escritorio-antes.webp" alt="Divisória de vidro antes, totalmente transparente">
-            <img class="depois" src="fotos/escritorio-depois.webp" alt="A mesma divisória depois, com faixa jateada">
-            <span class="etiqueta e-antes">Antes</span><span class="etiqueta e-depois">Depois</span>
-            <span class="divisor" aria-hidden="true"></span>
-            <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section id="trabalhos" class="secao">
       <div class="wrap">
         <div class="moldura moldura-secao">
@@ -88,6 +70,19 @@
           <!-- Para adicionar uma foto: copie esta linha para dentro da lista e troque o nome e a categoria
           <li data-cat="montra"><button type="button" data-foto="NOME" data-legenda="Legenda"><img src="fotos/NOME-p.webp" alt="Descrição" loading="lazy"><span>Título</span></button></li>
           -->
+          <div class="antes-grade trab-extra" data-cat="privacidade" hidden>
+            <header class="secao-topo">
+              <h3>Privacidade <em>sem perder a luz</em></h3>
+              <p>Arraste a barra para comparar a mesma divisória de escritório antes e depois da aplicação da película jateada.</p>
+            </header>
+            <div class="comparar">
+              <img src="fotos/escritorio-antes.webp" alt="Divisória de vidro antes, totalmente transparente">
+              <img class="depois" src="fotos/escritorio-depois.webp" alt="A mesma divisória depois, com faixa jateada">
+              <span class="etiqueta e-antes">Antes</span><span class="etiqueta e-depois">Depois</span>
+              <span class="divisor" aria-hidden="true"></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois">
+            </div>
+          </div>
           <ul class="galeria"></ul>
           <p class="vazio">Fotos em breve.</p>
         </div>

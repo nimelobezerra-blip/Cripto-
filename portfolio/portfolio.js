@@ -30,6 +30,7 @@ document.getElementById("ano").textContent = new Date().getFullYear();
 const filtros = document.querySelectorAll(".filtro");
 const itens = [...document.querySelectorAll(".galeria li")];
 const vazio = document.querySelector(".vazio");
+const extras = document.querySelectorAll(".trab-extra");
 const visiveis = () => itens.filter((li) => !li.hidden);
 function filtrar(b) {
   filtros.forEach((x) => {
@@ -37,7 +38,12 @@ function filtrar(b) {
     x.setAttribute("aria-pressed", x === b);
   });
   itens.forEach((li) => (li.hidden = li.dataset.cat !== b.dataset.filtro));
-  vazio.hidden = visiveis().length > 0;
+  let extra = false;
+  extras.forEach((e) => {
+    e.hidden = e.dataset.cat !== b.dataset.filtro;
+    if (!e.hidden) extra = true;
+  });
+  vazio.hidden = extra || visiveis().length > 0;
 }
 filtros.forEach((b) => b.addEventListener("click", () => filtrar(b)));
 filtrar(document.querySelector(".filtro.ativo") || filtros[0]);
