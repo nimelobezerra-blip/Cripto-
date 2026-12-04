@@ -25,14 +25,6 @@
     <text x="330" y="370">35</text><text x="670" y="370">35</text>
     <text x="370" y="535">80</text><text x="490" y="700">35</text><text x="550" y="820">35</text>
   </g>
-  <g font-size="16" fill="#0a6b3a" font-weight="bold">
-    <text x="720" y="130">1,050 m²</text>
-    <text x="720" y="250">1,050 m²</text>
-    <text x="720" y="370">0,455 m² cada</text>
-    <text x="400" y="535">1,200 m²</text>
-    <text x="530" y="700">0,735 m²</text>
-    <text x="600" y="820">0,840 m²</text>
-  </g>
 
   <g fill="#dbe7f7" stroke="#1a3a7a" stroke-width="2">
     <rect x="60" y="900" width="300" height="240"/>
@@ -45,9 +37,6 @@
     <text x="210" y="1160">150</text><text x="610" y="1160">150</text>
   </g>
   <g font-size="15" fill="#333"><text x="370" y="1025">120</text><text x="770" y="1025">120</text></g>
-  <g font-size="16" fill="#0a6b3a" font-weight="bold">
-    <text x="160" y="1185">1,800 m²</text><text x="560" y="1185">1,800 m²</text>
-  </g>
 
   <g font-size="16" fill="#222">
     <rect x="60" y="1200" width="880" height="340" fill="#f6f8fb" stroke="#c5cfdd"/>
@@ -62,6 +51,6 @@
     <text x="80" y="1450">H + I</text><text x="200" y="1450">150 × 120</text><text x="400" y="1450">2</text><text x="480" y="1450">1,800 m²</text><text x="660" y="1450">3,600 m²</text>
     <line x1="80" y1="1470" x2="920" y2="1470" stroke="#999"/>
     <text x="80" y="1505" font-weight="bold" font-size="20">TOTAL (9 peças)</text>
-    <text x="660" y="1505" font-weight="bold" font-size="20" fill="#0a6b3a">9,385 m²</text>
+    <text x="660" y="1505" font-weight="bold" font-size="20" fill="#222">9,385 m²</text>
   </g>
 </svg>
