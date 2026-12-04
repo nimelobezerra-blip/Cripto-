@@ -45,7 +45,7 @@ function filtrar(b) {
   });
   vazio.hidden = extra || visiveis().length > 0;
 }
-filtros.forEach((b) => b.addEventListener("click", () => filtrar(b)));
+filtros.forEach((b) => b.addEventListener("click", () => { filtrar(b); compMeio(); }));
 filtrar(document.querySelector(".filtro.ativo") || filtros[0]);
 
 // Foto ampliada
@@ -89,9 +89,17 @@ caixa.addEventListener("touchend", (e) => {
 
 // Antes e depois
 const comp = document.querySelector(".comparar");
-comp.querySelector("input").addEventListener("input", (e) =>
+const compBarra = comp.querySelector("input");
+compBarra.addEventListener("input", (e) =>
   comp.style.setProperty("--pos", e.target.value + "%")
 );
+// Começa sempre a meio (o navegador pode lembrar a posição anterior)
+function compMeio() {
+  compBarra.value = 50;
+  comp.style.setProperty("--pos", "50%");
+}
+compMeio();
+addEventListener("pageshow", compMeio);
 
 // Serviços: toque para abrir e ver detalhes
 document.querySelectorAll(".servico button").forEach((b) =>
