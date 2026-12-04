@@ -139,6 +139,8 @@ img { display: block; max-width: 100%; }
 .filtro.ativo { color: var(--marca); border-bottom-color: var(--marca); font-weight: 500; }
 .galeria { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 32px 16px; }
 .galeria li[hidden], .vazio[hidden], .trab-extra[hidden] { display: none; }
+.comparar-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.trab-extra > .secao-topo { margin-bottom: 24px; }
 .trab-extra h3 { font-size: clamp(26px, 3.4vw, 40px); font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; margin: 0 0 16px; }
 .trab-extra h3 em { font-family: var(--serif); font-style: italic; font-weight: 400; white-space: nowrap; }
 .galeria:empty { display: none; }
@@ -201,6 +203,7 @@ img { display: block; max-width: 100%; }
   .hero { padding: 56px 0 0; }
   .moldura { padding: 10px 10px 0; margin-right: 10px; box-shadow: 10px 10px 0 -1px var(--fundo), 10px 10px 0 0 var(--marca); }
   .moldura-secao { padding: 24px 20px; }
+  .comparar-lista { grid-template-columns: 1fr; }
   .servico button span { font-size: 18px; }
   .moldura figcaption { font-size: 18px; padding: 12px 2px 14px; }
   .secao { padding: 43px 0; }
