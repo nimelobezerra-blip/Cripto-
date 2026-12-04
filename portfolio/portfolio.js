@@ -31,18 +31,16 @@ const filtros = document.querySelectorAll(".filtro");
 const itens = [...document.querySelectorAll(".galeria li")];
 const vazio = document.querySelector(".vazio");
 const visiveis = () => itens.filter((li) => !li.hidden);
-vazio.hidden = itens.length > 0;
-filtros.forEach((b) =>
-  b.addEventListener("click", () => {
-    filtros.forEach((x) => {
-      x.classList.toggle("ativo", x === b);
-      x.setAttribute("aria-pressed", x === b);
-    });
-    const f = b.dataset.filtro;
-    itens.forEach((li) => (li.hidden = f !== "todos" && li.dataset.cat !== f));
-    vazio.hidden = visiveis().length > 0;
-  })
-);
+function filtrar(b) {
+  filtros.forEach((x) => {
+    x.classList.toggle("ativo", x === b);
+    x.setAttribute("aria-pressed", x === b);
+  });
+  itens.forEach((li) => (li.hidden = li.dataset.cat !== b.dataset.filtro));
+  vazio.hidden = visiveis().length > 0;
+}
+filtros.forEach((b) => b.addEventListener("click", () => filtrar(b)));
+filtrar(document.querySelector(".filtro.ativo") || filtros[0]);
 
 // Foto ampliada
 const caixa = document.querySelector(".caixa-foto");
