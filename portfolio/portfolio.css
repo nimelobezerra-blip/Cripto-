@@ -85,7 +85,8 @@ img { display: block; max-width: 100%; }
 /* Serviços: toque para abrir */
 .servicos { list-style: none; padding: 0; margin: 0; counter-reset: s; border-bottom: 1px solid var(--linha); }
 .servico { counter-increment: s; border-top: 1px solid var(--linha); transition: border-color .3s; }
-.servico.aberto, .servico:hover { border-top-color: var(--marca); }
+.servico.aberto { border-top-color: var(--marca); }
+@media (hover: hover) { .servico:hover { border-top-color: var(--marca); } }
 .servico h3 { margin: 0; font-size: inherit; }
 .servico button {
   width: 100%; display: grid; grid-template-columns: 56px 1fr 28px; align-items: center; gap: 12px;
@@ -93,7 +94,7 @@ img { display: block; max-width: 100%; }
 }
 .servico button::before { content: counter(s, decimal-leading-zero); font-family: var(--serif); font-style: italic; font-size: 24px; line-height: 1; color: var(--marca); }
 .servico button span { font-size: clamp(20px, 2.4vw, 28px); font-weight: 500; letter-spacing: -0.02em; transition: color .2s, transform .3s cubic-bezier(.2, .7, .2, 1); }
-.servico button:hover span { color: var(--marca); transform: translateX(6px); }
+@media (hover: hover) { .servico button:hover span { color: var(--marca); transform: translateX(6px); } }
 .servico button:focus-visible { outline: 2px solid var(--marca); outline-offset: 4px; }
 .mais { position: relative; width: 28px; height: 28px; border: 1px solid var(--linha); border-radius: 50%; transition: transform .35s cubic-bezier(.2, .7, .2, 1), background .2s, border-color .2s; }
 .mais::before, .mais::after { content: ""; position: absolute; top: 50%; left: 50%; width: 11px; height: 1.5px; background: currentColor; translate: -50% -50%; }
@@ -110,6 +111,8 @@ img { display: block; max-width: 100%; }
 .antes-grade .secao-topo { margin-bottom: 0; }
 .moldura-secao { max-width: none; padding: 48px; margin-right: 14px; }
 .moldura-secao h2 em { white-space: nowrap; }
+.moldura .servicos { border-bottom: 0; }
+.moldura .servicos .servico:last-child .servico-dentro p { margin-bottom: 8px; }
 .comparar { --pos: 50%; position: relative; aspect-ratio: 3 / 4; max-height: 640px; width: 100%; border-radius: 4px; overflow: hidden; background: var(--cinza); }
 .comparar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .comparar .depois { clip-path: inset(0 0 0 var(--pos)); }
@@ -196,6 +199,7 @@ img { display: block; max-width: 100%; }
   .hero { padding: 56px 0 0; }
   .moldura { padding: 10px 10px 0; margin-right: 10px; box-shadow: 10px 10px 0 -1px var(--fundo), 10px 10px 0 0 var(--marca); }
   .moldura-secao { padding: 24px 20px; }
+  .servico button span { font-size: 18px; }
   .moldura figcaption { font-size: 18px; padding: 12px 2px 14px; }
   .secao { padding: 72px 0; }
   .secao-topo { margin-bottom: 32px; }
