@@ -58,7 +58,16 @@ img { display: block; max-width: 100%; }
 .hero .rotulo-secao { color: rgba(255, 255, 255, .7); }
 .hero h1 em { color: #cfdcea; }
 .hero h1 { font-size: clamp(40px, 7vw, 84px); max-width: 14ch; letter-spacing: -0.035em; line-height: 1.02; }
-.hero-video { aspect-ratio: 4 / 5; max-width: 520px; width: 100%; margin: 0 auto; background: var(--cinza); }
+.hero-video { aspect-ratio: 4 / 5; width: 100%; background: var(--cinza); border-radius: 2px; }
+/* Moldura do vídeo: passe-partout branco com contorno azul desfasado */
+.moldura {
+  max-width: 500px; margin: 0 auto 14px; padding: 14px 14px 0; background: #fff;
+  border: 1px solid var(--linha); border-radius: 6px;
+  box-shadow: 14px 14px 0 -1px var(--fundo), 14px 14px 0 0 var(--marca);
+}
+.moldura figcaption { display: flex; justify-content: space-between; align-items: center; padding: 14px 2px 16px; font-family: var(--serif); font-style: italic; font-size: 20px; color: var(--marca); }
+.ao-vivo { display: inline-flex; align-items: center; gap: 10px; }
+.ao-vivo::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #d9483b; box-shadow: 0 0 0 4px rgba(217, 72, 59, .15); }
 .hero-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
 .foto { position: relative; display: block; border-radius: 4px; overflow: hidden; }
 
@@ -183,7 +192,8 @@ img { display: block; max-width: 100%; }
 /* Celular */
 @media (max-width: 860px) {
   .hero { padding: 56px 0 0; }
-  .hero-video { max-width: none; }
+  .moldura { padding: 10px 10px 0; margin-right: 10px; box-shadow: 10px 10px 0 -1px var(--fundo), 10px 10px 0 0 var(--marca); }
+  .moldura figcaption { font-size: 18px; padding: 12px 2px 14px; }
   .secao { padding: 72px 0; }
   .secao-topo { margin-bottom: 32px; }
   .servico-dentro { padding-left: 0; }
