@@ -86,30 +86,15 @@ img { display: block; max-width: 100%; }
 .secao { padding: 120px 0; border-bottom: 1px solid var(--linha); scroll-margin-top: 64px; }
 
 
-/* Serviços: toque para abrir */
+/* Serviços */
 .servicos { list-style: none; padding: 0; margin: 0; counter-reset: s; border-bottom: 1px solid var(--linha); }
 .servico { counter-increment: s; border-top: 1px solid var(--linha); transition: border-color .3s; }
-.servico.aberto, .servico:hover { border-top-color: var(--marca); }
-.servico h3 { margin: 0; font-size: inherit; }
-.servico button {
-  width: 100%; display: grid; grid-template-columns: 56px 1fr 28px; align-items: center; gap: 12px;
-  padding: 26px 0; background: none; border: 0; cursor: pointer; text-align: left; color: inherit; font: inherit;
+.servico:hover { border-top-color: var(--marca); }
+.servico h3 {
+  display: grid; grid-template-columns: 56px 1fr; align-items: center; gap: 12px; padding: 26px 0;
+  font-size: clamp(20px, 2.4vw, 28px); font-weight: 500; letter-spacing: -0.02em;
 }
-.servico button::before { content: counter(s, decimal-leading-zero); font-family: var(--serif); font-style: italic; font-size: 24px; line-height: 1; color: var(--marca); }
-.servico button span { font-size: clamp(20px, 2.4vw, 28px); font-weight: 500; letter-spacing: -0.02em; transition: color .2s, transform .3s cubic-bezier(.2, .7, .2, 1); }
-.servico button:hover span { color: var(--marca); transform: translateX(6px); }
-.servico button:focus-visible { outline: 2px solid var(--marca); outline-offset: 4px; }
-.mais { position: relative; width: 28px; height: 28px; border: 1px solid var(--linha); border-radius: 50%; transition: transform .35s cubic-bezier(.2, .7, .2, 1), background .2s, border-color .2s; }
-.mais::before, .mais::after { content: ""; position: absolute; top: 50%; left: 50%; width: 11px; height: 1.5px; background: currentColor; translate: -50% -50%; }
-.mais::after { rotate: 90deg; transition: opacity .2s; }
-.servico.aberto .mais { transform: rotate(180deg); background: var(--marca); border-color: var(--marca); color: #fff; }
-.servico.aberto .mais::after { opacity: 0; }
-.servico-corpo { display: grid; grid-template-rows: 0fr; visibility: hidden; transition: grid-template-rows .45s cubic-bezier(.2, .7, .2, 1), visibility .45s; }
-.servico.aberto .servico-corpo { grid-template-rows: 1fr; visibility: visible; }
-.servico-dentro { overflow: hidden; display: grid; grid-template-columns: 1fr minmax(0, 360px); gap: 32px; align-items: start; padding-left: 68px; }
-.servico-dentro p { margin: 0 0 28px; color: var(--suave); font-size: 16px; max-width: 46ch; }
-.servico-dentro img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; margin-bottom: 28px; }
-.servico-dentro:not(:has(img)) { grid-template-columns: 1fr; }
+.servico h3::before { content: counter(s, decimal-leading-zero); font-family: var(--serif); font-style: italic; font-size: 24px; font-weight: 400; line-height: 1; color: var(--marca); }
 
 /* Antes e depois */
 .antes-grade { display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: center; }
@@ -202,9 +187,7 @@ img { display: block; max-width: 100%; }
   .hero-video { max-height: none; }
   .secao { padding: 72px 0; }
   .secao-topo { margin-bottom: 32px; }
-  .servico-dentro { grid-template-columns: 1fr; padding-left: 0; gap: 0; }
-  .servico-dentro p { margin-bottom: 16px; }
-  .servico button { grid-template-columns: 44px 1fr 28px; padding: 22px 0; }
+  .servico h3 { grid-template-columns: 44px 1fr; padding: 22px 0; }
   .faixa { margin-top: 48px; padding: 16px 0; }
   .antes-grade, .contato-grade { grid-template-columns: 1fr; gap: 32px; }
 }
