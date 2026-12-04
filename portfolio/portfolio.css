@@ -141,6 +141,8 @@ img { display: block; max-width: 100%; }
 .galeria li[hidden], .vazio[hidden], .trab-extra[hidden] { display: none; }
 .foto-unica { max-width: 760px; margin-inline: auto; }
 .foto-unica img { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--cinza); }
+.fotos-coluna { display: grid; gap: 24px; max-width: 760px; margin-inline: auto; }
+.fotos-coluna img { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--cinza); }
 .comparar-unico { max-width: 520px; margin-inline: auto; }
 .comparar-lista { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
 .trab-extra > .secao-topo { margin-bottom: 24px; }
