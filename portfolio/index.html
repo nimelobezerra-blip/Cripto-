@@ -12,8 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="portfolio.css?v=202612042319">
-  <script src="portfolio.js?v=202612042319" defer></script>
+  <link rel="stylesheet" href="portfolio.css?v=202612050022">
+  <script src="portfolio.js?v=202612050022" defer></script>
 </head>
 <body>
 
@@ -36,8 +36,15 @@
   <main id="inicio">
 
     <section class="hero">
-      <div class="wrap">
+      <div class="wrap hero-grade">
         <h1>Vinil bem aplicado <em>muda qualquer espaço.</em></h1>
+        <div class="comparar hero-comparar">
+          <img src="fotos/parede-antes.webp" alt="Parede branca de corredor antes da aplicação">
+          <img class="depois" src="fotos/parede-depois.webp" alt="A mesma parede depois, revestida a vermelho">
+          <span class="etiqueta e-antes">Antes</span><span class="etiqueta e-depois">Depois</span>
+          <span class="divisor" aria-hidden="true"></span>
+          <input type="range" min="0" max="100" value="50" autocomplete="off" aria-label="Comparar antes e depois">
+        </div>
       </div>
     </section>
 
