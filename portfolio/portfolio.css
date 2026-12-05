@@ -136,6 +136,7 @@ img { display: block; max-width: 100%; }
 .galeria { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 32px 16px; }
 .galeria li[hidden], .vazio[hidden], .trab-extra[hidden] { display: none; }
 .foto-unica { max-width: 760px; margin-inline: auto; }
+.foto-alta { max-width: 520px; }
 .foto-unica img { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--cinza); }
 .fotos-coluna { display: grid; gap: 24px; max-width: 760px; margin-inline: auto; }
 .fotos-coluna img { display: block; width: 100%; height: auto; border-radius: 4px; background: var(--cinza); }
