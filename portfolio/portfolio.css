@@ -59,8 +59,8 @@ img { display: block; max-width: 100%; }
 .hero h1 em { color: #cfdcea; }
 .hero h1 { font-size: clamp(40px, 7vw, 84px); max-width: 14ch; letter-spacing: -0.035em; line-height: 1.02; }
 .hero-grade { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
-.hero-comparar { max-width: 480px; justify-self: end; box-shadow: 0 24px 60px -20px rgba(0, 0, 0, .5); }
-.hero-comparar:focus-within { outline-color: #fff; }
+.hero-comparar { max-width: 480px; justify-self: end; box-shadow: 0 0 0 8px var(--marca), 0 0 0 9px rgba(255, 255, 255, .32), 0 24px 60px -20px rgba(0, 0, 0, .5); }
+.hero-comparar:focus-within { outline-color: #fff; outline-offset: 14px; }
 .hero-video { aspect-ratio: 4 / 5; width: 100%; background: var(--cinza); border-radius: 2px; }
 /* Moldura do vídeo: passe-partout branco com contorno azul desfasado */
 .moldura {
@@ -222,7 +222,8 @@ img { display: block; max-width: 100%; }
 @media (max-width: 860px) {
   .hero { padding: 56px 0; }
   .hero-grade { grid-template-columns: 1fr; gap: 32px; }
-  .hero-comparar { max-width: none; justify-self: stretch; }
+  .hero-comparar { max-width: none; justify-self: stretch; box-shadow: 0 0 0 6px var(--marca), 0 0 0 7px rgba(255, 255, 255, .32), 0 24px 60px -20px rgba(0, 0, 0, .5); }
+  .hero-grade { padding-inline: 7px; }
   .moldura { padding: 10px 10px 0; margin-right: 10px; box-shadow: 10px 10px 0 -1px var(--fundo), 10px 10px 0 0 var(--marca); }
   .moldura-secao { padding: 24px 20px; }
   .comparar-lista { grid-template-columns: 1fr; }
